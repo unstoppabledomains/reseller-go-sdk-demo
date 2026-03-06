@@ -193,20 +193,20 @@ function OverviewDetail({ detail }: { detail: DomainSearchResult }) {
       {(reg?.pricing as any)?.renewal?.subTotal?.usdCents != null && (
         <p>
           <strong>Renewal price:</strong> $
-          {((reg.pricing as any).renewal.subTotal.usdCents / 100).toFixed(2)}
+          {((reg?.pricing as any).renewal.subTotal.usdCents / 100).toFixed(2)}
           /year
         </p>
       )}
       {(reg?.icann as any)?.ownershipVerification && (
         <p>
           <strong>ICANN verification:</strong>{" "}
-          {String((reg.icann as any).ownershipVerification)}
+          {String((reg?.icann as any).ownershipVerification)}
         </p>
       )}
       {(reg?.icann as any)?.registrar?.type && (
         <p>
           <strong>Registrar type:</strong>{" "}
-          {String((reg.icann as any).registrar.type)}
+          {String((reg?.icann as any).registrar.type)}
         </p>
       )}
     </article>
